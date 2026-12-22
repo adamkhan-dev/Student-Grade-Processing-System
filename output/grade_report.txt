@@ -1,0 +1,9 @@
+FA24-BCS-011   Adam Khan              88     B    PASS
+FA24-BCS-039   Ihtisham Khan          84     B    PASS
+FA24-BCS-005   Abdul Rehman Qaisrani  91     A    PASS
+FA24-BCS-042   Zeeshan Khan           76     C    PASS
+FA24-BCS-048   Ayesha Tariq           63     D    PASS
+FA24-BCS-051   Bilal Ahmed            54     E    PASS
+FA24-BCS-055   Hina Mahmood           44     F    FLAGGED
+FA24-BCS-060   Usman Farooq           38     F    FLAGGED
+Count=8 Min=38.00 Max=91.00 Mean=67.25 Median=69.50
